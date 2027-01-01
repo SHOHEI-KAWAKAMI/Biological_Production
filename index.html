@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>生物育成の人生ゲーム</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMzM5OTY2Ii8+PHJlY3QgeD0iMjIiIHk9IjQ0IiB3aWR0aD0iNTYiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9IiMzMzk5NjYiPjxjaXJjbGUgY3g9IjM2IiBjeT0iNTciIHI9IjUiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjY2IiByPSI1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI3NSIgcj0iNSIvPjwvZz48cGF0aCBkPSJNNTAgNDVWMjgiIHN0cm9rZT0iI0U2RkZFOSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTAgMzBDNDggMTUgMzUgMTEgMjMgMTRjMiAxNCAxNCAyMCAyNyAxNnpNNTAgMjdDNTIgMTMgNjUgOCA3NyAxMWMtMiAxNC0xNCAyMC0yNyAxNnoiIGZpbGw9IiNFNkZGRTkiLz48L3N2Zz4K">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#E6FFE9;color:#1f3d2e;font-family:sans-serif;line-height:1.6}
@@ -34,7 +35,7 @@ tr.active{background:#fcf1df}
 </style>
 </head>
 <body>
-<header><small>Design by SHOHEI TOWN</small><h1>🌱 生物育成の人生ゲーム</h1></header>
+<header><small>Design by SHOHEI TOWN</small><h1><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMzM5OTY2Ii8+PHJlY3QgeD0iMjIiIHk9IjQ0IiB3aWR0aD0iNTYiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9IiMzMzk5NjYiPjxjaXJjbGUgY3g9IjM2IiBjeT0iNTciIHI9IjUiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjY2IiByPSI1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI3NSIgcj0iNSIvPjwvZz48cGF0aCBkPSJNNTAgNDVWMjgiIHN0cm9rZT0iI0U2RkZFOSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTAgMzBDNDggMTUgMzUgMTEgMjMgMTRjMiAxNCAxNCAyMCAyNyAxNnpNNTAgMjdDNTIgMTMgNjUgOCA3NyAxMWMtMiAxNC0xNCAyMC0yNyAxNnoiIGZpbGw9IiNFNkZGRTkiLz48L3N2Zz4K" alt="" width="44" height="44" style="vertical-align:middle;margin-right:8px">生物育成の人生ゲーム</h1></header>
 <main>
 <section id="setup" class="card">
   <p>農家タイプを選び、1000万円から経営を始めます。研修や投資はお金がかかりますが、後で効果が出ます（最大3回、残りはゴールで精算）。</p>
@@ -60,6 +61,7 @@ tr.active{background:#fcf1df}
 </section>
 <p><button id="save" hidden>できごとログをTXTで保存</button></p>
 </main>
+<footer style="background:#339966;color:#fff;text-align:center;padding:16px;font-size:13px">制作者：川上 翔平（SHOHEI Kawakami） ／ 問い合わせ：神奈川県厚木市立小鮎中学校 ／ koayu-js[at]edu.city.atsugi.kanagawa.jp（[at]を@に変えてください）</footer>
 <script>
 // 書式「出来事|金額|効果」 効果: h収穫 e効率 d被害 b病気 c費用 s販売 p品質（数字付きは投資）
 const base = `スタート！|0
